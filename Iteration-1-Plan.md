@@ -9,6 +9,10 @@ A working web app that displays poll questions, allows a visitor to select a pol
 5. Poll questions and choices are saved to a database.
 6. Poll questions are created using the admin interface (no custom interface yet).
 
+# Milestone
+Application displays a list of active polls and allows voting on each poll.
+Application shows total "votes" for each choice in a poll. Results are persistent across restart.
+
 # Evaluation Criteria
 1. Application runs, displays list of current poll questions.
 2. User can select a poll question, see a list of choices, select a choice, and submit his choice. His selection is added to the "vote" count for the selected choice.
@@ -19,7 +23,3 @@ A working web app that displays poll questions, allows a visitor to select a pol
 7. Application has at least 2 interesting questions. 
 8. All code committed to Github on iteration1 branch and merged into master.
 
-# Retrospective Summary
-> Review your work and what you learned about applying a process and/or technology.
-
-> Summarize what you learned here. This is a reminder to yourself and an aid to other students.
